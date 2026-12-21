@@ -8,12 +8,13 @@
   "scripts": {
     "dev": "vite dev --port 3000",
     "generate-routes": "vite build",
-    "build": "vite build",
+    "build": "cf build",
     "preview": "vite preview",
     "format": "biome format",
     "lint": "biome lint",
     "check": "biome check",
-    "deploy": "pnpm run build && wrangler deploy"
+    "deploy": "cf deploy",
+    "cf-typegen": "cf workers types"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.5",
@@ -31,12 +32,13 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.10",
-    "@cloudflare/vite-plugin": "^1.72.1",
+    "@cloudflare/vite-plugin": "^2.2.0",
     "@tanstack/devtools-vite": "0.8.7",
     "@types/node": "^26.6.11",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
+    "cf": "^1.2.0",
     "typescript": "^7.0.2",
     "vite": "^8.4.1",
     "wrangler": "^4.171.1"
