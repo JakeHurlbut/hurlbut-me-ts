@@ -1,6 +1,6 @@
 import { defineConfig } from "cf/config";
 
-// Previews use the same configuration as production (the old wrangler.jsonc had an empty `previews: {}`).
+// Previews use the same configuration as production.
 export default defineConfig({
 	worker: {
 		name: "hurlbut-dot-me",
