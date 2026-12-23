@@ -29,14 +29,7 @@ export default function SocialLink({ service, url }: SocialLinkProps) {
 		>
 			<a href={url} rel={rel} target="_blank">
 				{icon && (
-					// DIN's tall ascent sits the caps below the line-box center; drop the
-					// icon to match the cap-height center instead.
-					<svg
-						viewBox="0 0 24 24"
-						fill="currentColor"
-						aria-hidden="true"
-						className="translate-y-[0.1em]"
-					>
+					<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
 						<path d={icon} />
 					</svg>
 				)}

@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "@fontsource-variable/cabin";
 
 /*
   Theme follows the OS setting (equivalent to next-themes defaultTheme="system"
@@ -36,7 +37,7 @@
 	--color-brand: var(--brand);
 	--font-heading: var(--font-sans);
 	--font-sans:
-		"ff-din-paneuropean", ui-sans-serif, system-ui, sans-serif,
+		"Cabin Variable", ui-sans-serif, system-ui, sans-serif,
 		"Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
 }
 

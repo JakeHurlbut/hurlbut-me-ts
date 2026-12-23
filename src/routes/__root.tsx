@@ -4,8 +4,6 @@ import { TanStackRouterDevtoolsPanel } from "@tanstack/react-router-devtools";
 
 import appCss from "../styles.css?url";
 
-const TYPEKIT_CSS = "https://use.typekit.net/scj5ddn.css";
-
 export const Route = createRootRoute({
 	head: () => ({
 		meta: [
@@ -16,15 +14,6 @@ export const Route = createRootRoute({
 		],
 		links: [
 			{ rel: "icon", href: "/favicon.ico" },
-			// Kit CSS @imports a tracking stylesheet from p.typekit.net, and font
-			// files are fetched from use.typekit.net in CORS mode.
-			{ rel: "preconnect", href: "https://p.typekit.net" },
-			{
-				rel: "preconnect",
-				href: "https://use.typekit.net",
-				crossOrigin: "anonymous",
-			},
-			{ rel: "stylesheet", href: TYPEKIT_CSS },
 			{ rel: "stylesheet", href: appCss },
 		],
 	}),
